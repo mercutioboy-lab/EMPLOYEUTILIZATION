@@ -3384,7 +3384,7 @@
       "checksum": "17f847933966777e7397760158d3dc05"
     },
     ".Rprofile": {
-      "checksum": "b40148da1cc4bdd8bd4f01461bc6b551"
+      "checksum": "762b288dc0d65d650f8859b8e1fc89ba"
     },
     "app.R": {
       "checksum": "d2a729686700b5e153cf545070e60b32"
@@ -3426,7 +3426,7 @@
       "checksum": "f765a686ae6a5b10bc66d20d1eb4c552"
     },
     "README.md": {
-      "checksum": "04a9027c8d60be9383ddb989c753d3f9"
+      "checksum": "35e6d6358834998720e4395a33f54074"
     },
     "renv.lock.bak": {
       "checksum": "1555d2a19351b4d5d1895675fe278b97"
